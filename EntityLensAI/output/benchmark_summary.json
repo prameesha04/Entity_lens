@@ -1,0 +1,70 @@
+{
+  "benchmark_date": "2026-10-11T09:43:17.048230+00:00",
+  "random_seed": 42,
+  "evaluated_test_entities": 500,
+  "evaluated_candidate_pairs": 20000,
+  "feature_set": [
+    "name_ratio",
+    "name_token_set_ratio",
+    "name_token_sort_ratio",
+    "address_ratio",
+    "address_token_set_ratio",
+    "character_similarity",
+    "country_match"
+  ],
+  "results": [
+    {
+      "Model": "RapidFuzz Rule-Based",
+      "Threshold Config": "similarity_threshold=85.0",
+      "Inference Time (s)": 0.563,
+      "true_positives": 635,
+      "false_positives": 5,
+      "false_negatives": 173,
+      "precision": 0.9921875,
+      "recall": 0.7858910891089109,
+      "f05": 0.9426959619952495,
+      "macro_f05": 0.8629,
+      "candidate_recall": 0.9963
+    },
+    {
+      "Model": "Logistic Regression",
+      "Threshold Config": "prob_threshold=0.80",
+      "Inference Time (s)": 0.5746,
+      "true_positives": 802,
+      "false_positives": 2,
+      "false_negatives": 6,
+      "precision": 0.9975124378109452,
+      "recall": 0.9925742574257426,
+      "f05": 0.9965208747514911,
+      "macro_f05": 0.9962,
+      "candidate_recall": 0.9963
+    },
+    {
+      "Model": "LightGBM (Raw Prob)",
+      "Threshold Config": "prob_threshold=0.10",
+      "Inference Time (s)": 0.6132,
+      "true_positives": 804,
+      "false_positives": 2,
+      "false_negatives": 4,
+      "precision": 0.9975186104218362,
+      "recall": 0.995049504950495,
+      "f05": 0.9970238095238096,
+      "macro_f05": 0.9969,
+      "candidate_recall": 0.9963
+    },
+    {
+      "Model": "EntityLens Hybrid",
+      "Threshold Config": "prob=0.10, margin=0.12, sim=65.0, reciprocal=True",
+      "Inference Time (s)": 0.7111,
+      "true_positives": 649,
+      "false_positives": 0,
+      "false_negatives": 159,
+      "precision": 1.0,
+      "recall": 0.8032178217821783,
+      "f05": 0.9532902467685075,
+      "macro_f05": 0.876,
+      "candidate_recall": 0.9963
+    }
+  ],
+  "best_model_by_f05": "LightGBM (Raw Prob)"
+}

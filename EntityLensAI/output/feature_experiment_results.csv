@@ -1,0 +1,6 @@
+Experiment,Feature Count,Probability Thresh,Margin Thresh,Similarity Thresh,Reciprocal Check,Time (s),true_positives,false_positives,false_negatives,precision,recall,f05,macro_f05
+LightGBM 7-feat (Raw Prob),7,0.1,0.0,0.0,False,0.5316,804,2,4,0.9975,0.995,0.997,0.9969
+LightGBM 12-feat (Raw Prob),12,0.1,0.0,0.0,False,0.459,805,0,3,1.0,0.9963,0.9993,0.999
+Existing Hybrid (7-feat),7,0.2,0.12,65.0,True,0.6579,649,0,159,1.0,0.8032,0.9533,0.876
+"Optimized Hybrid (7-feat, sim=15.0)",7,0.2,0.12,15.0,True,0.6296,803,0,5,1.0,0.9938,0.9988,0.9967
+"Optimized Hybrid (12-feat, sim=15.0)",12,0.2,0.12,15.0,True,0.6192,805,0,3,1.0,0.9963,0.9993,0.999

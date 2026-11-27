@@ -1,0 +1,701 @@
+entity_id	business_name	business_address	country
+S2_00598	Nova Works Healthcare	916 105 Market Road, Melbourne 46963	Australia
+S2_00216	Blue  Works  Foods	199 9 Lake Rd., Singapore 28286	Singapore
+S2_00429	Golden Bridge Solutions	52 80 Park Street, New York 36363	United States
+S2_00533	Nova Craft Agriculture	956 100 Industrial Road, Boston 98593	United States
+S2_00514	Royal Vista Traders	330 64 Park Street, Singapore 46123	Singapore
+S2_00418	Prime Core Healthcare	114 112 Market Rd., Melbourne 92651	Australia
+S2_00037	Solutions Point Blue	434 112 Central Ave, New York 26580	United States
+S2_00498	Vertex Bridge Foods	108 148 Central Avenue, Brisbane 58076	Australia
+S2_00254	Alpha Works Electronics	933 48 Station Rd	United States
+S2_00252	Prime Vista Technology	414 77 Industrial Road, Singapore 13491	Singapore
+S2_00197	Construction Sphere Unity	464 11 Main Rd, Melbourne 64334	Australia
+S2_00281	Bright Nest Technolog	402  134  Station  Road,  Birmingham  23939	United Kingdom
+S2_00437	Vertex Nest Finance	178 54 Industrial Road, Sydney 98811	Australia
+S2_00363	Green Edge Health Care	250 56 Main Rd, Sydney 87430	Australia
+S2_00106	Sunrise Spher Education	813 140 Market Road, Bangalore 17608	India
+S2_00309	Ever Star Electronic	635 58 Industrial Rd, Coimbatore 99067	India
+S2_00619	Future Point Traders	688 121 Park Street, Sydney 59653	Australia
+S2_00182	Global  Link  Foods	309  76  Lake  Road,  Brisbane  66770	Australia
+S2_00586	Ever Craft Logistics	475 115 Market Road, Chicago 94622	United States
+S2_00178	Technologies Sphere Unity	68 118 Park St., Singapore 29554	Singapore
+S2_00260	URBAN CRAFT HEALTHCARE	645 138 Lake Rd., Chicago 51540	United States
+S2_00108	Technologies Core Sunrise	353 25 Market Road, Melbourne 72750	Australia
+S2_00506	Green Star Technologies	62 122 Industrial Road, Chicago 68079	United States
+S2_00419	Silver  Hub  Agriculture	649  40  Lake  Road,  New  York  40870	United States
+S2_00695	Metro Tech Solutions	94 143 Main Road, Boston 50463	United States
+S2_00465	Vertex Tech Logistics	660 111 Main Road, Boston 15810	United States
+S2_00509	Bright Works Foods	175 89 Main Road, Boston 62207	United States
+S2_00282	vertex sphere manufacturing	971 117 Industrial Rd, Manchester 82472	United Kingdom
+S2_00336	royal core foods	483 135 Market Rd., Austin 24676	United States
+S2_00585	Prime Wave Agriculture	30 24 Park Street, Chennai 14421	India
+S2_00264	Traders Star Vision	554  85  Lake  Road,  Manchester  28035	United Kingdom
+S2_00481	Golden Point Finance	645 8 MG Road, Birmingham 60068	United Kingdom
+S2_00244	blue hub finance	244  37  Station  Road,  Singapore  92888	Singapore
+S2_00328	Nova Link Electronics	898 117 Main Road Boston 89471	United States
+S2_00542	Green Vista Traders	167 44 Industrial Road, Pune 60761	India
+S2_00100	Green  Star  Construction	274 32 Main Rd., Melbourne 76709	Australia
+S2_00497	Green Star Solutions	177 131 Main Road, Singapore 21508	Singapore
+S2_00408	Nova Link Healthcar	142  76  Station  Road,  Boston  39702	United States
+S2_00451	Alpha Field Manufacturing	870 122 MG Road, Pune 59542	India
+S2_00022	FUTURE CRAFT HEALTHCARE	664  67  MG  Road,  Chicago  17898	United States
+S2_00536	Sunrise Nest Solutions	764 96 Lake Road, Pune 20193	India
+S2_00263	Traders Bridge Global	129 126 Main Road, Mumbai 62432	India
+S2_00325	bright star traders	474 37 Central Ave., Delhi 33538	India
+S2_00403	Metro Works Food	739  133  Main  Road,  Melbourne  21844	Australia
+S2_00574	Golden Field Technologies	182 36 MG Road, Hyderabad 65969	India
+S2_00621	Metro Hub Manufacturing	446 8 Industrial Road, London 24350	United Kingdom
+S2_00021	Foods Mart Unity	926 3 Market Road, Boston 34393	United States
+S2_00116	PRIM CRAFT EDUCATION	916 131 Industrial Rd, New York 31935	United States
+S2_00057	Nova  Works  Healthcare	351 146 Lake Rd., Singapore 68650	Singapore
+S2_00357	ROYAL STAR FINANCE	318  12  Station  Road,  Pune  94420	India
+S2_00142	future spark technologies	353  96  Central  Avenue,  Mumbai  80462	India
+S2_00341	Golden  Star  Construction	118 123 Station Road Coimbatore 77842	India
+S2_00231	GLOBAL CRAFT FINANCE	790 5 Station Rd, Singapore 20351	Singapore
+S2_00470	Golden Bridge Logistics	597 23 Lake Road, Coimbatore 20244	India
+S2_00452	Green Field Foods	197 10 Station Road, New York 35017	United States
+S2_00096	Prime Tech Healthcar	979 74 MG Rd., Hyderabad 85825	India
+S2_00095	Royal  World  Solutions	738  82  Market  Road,  Brisbane  76207	Australia
+S2_00128	Sunrise Field Solutions	272 11 Central Avenue Hyderabad 87281	India
+S2_00635	Bright Craft Solutions	368 74 Lake Road, Melbourne 27610	Australia
+S2_00175	Foods World Urban	558 114 MG Rd., New York 84646	United States
+S2_00171	Alpha  Hub  Education	681 94 Lake Road Singapore 38967	Singapore
+S2_00478	Blue Link Solutions	583 116 Central Avenue, Hyderabad 65237	India
+S2_00225	SILVER SPHERE LOGISTICS	656 140 Station Road, Brisbane 46694	Australia
+S2_00257	VISION MART EDUCATION	581 74 Market Rd, Brisbane 86392	Australia
+S2_00524	Global Core Technologies	753 150 Market Road, Delhi 27872	India
+S2_00427	Bright  Sphere  Manufacturing	170 45 Park St., Hyderabad 44670	India
+S2_00670	Vertex Mart Construction	635 32 Central Avenue, Bangalore 65647	India
+S2_00283	Construction Mart Golden	481 34 Market Road Delhi 55058	India
+S2_00299	visio wave education	146 32 Market Road Boston 66853	United States
+S2_00154	ALPHA FIELD FOODS	330 89 Lake Road, Singapore 35032	Singapore
+S2_00653	Vertex Mart Technologies	896 124 Industrial Road, Chicago 67968	United States
+S2_00547	Sunrise Wave Foods	75 36 Market Road, Boston 56441	United States
+S2_00051	ever bridge electronics	611 100 Central Ave., London 75185	United Kingdom
+S2_00591	Sunrise Edge Manufacturing	943 140 Park Street, Austin 83874	United States
+S2_00050	VISION EDGE ELECTRONICS	860 57 Station Road Sydney 48503	Australia
+S2_00105	Prime Works Healthcare	719 48 Lake Road Boston 26428	United States
+S2_00602	Bright Tech Foods	421 124 Central Avenue, Bangalore 64907	India
+S2_00501	Golden Star Education	821 118 Central Avenue, Chicago 51616	United States
+S2_00115	vision point traders	824 7 Lake Rd, Singapore 32796	Singapore
+S2_00474	Vision Wave Manufacturing	371 106 Central Avenue, Singapore 49539	Singapore
+S2_00155	Education Link Unity	325 116 Station Road, Melbourne 58908	Australia
+S2_00303	SILVER VISTA TRADERS	588 67 Central Avenue, Birmingham 82173	United Kingdom
+S2_00371	Green Pea Electronic	656 122 Industrial Road Chennai 69760	India
+S2_00134	Smart Tec Agriculture	381  125  Station  Road,  Singapore  27872	Singapore
+S2_00045	unity works agriculture	503 86 MG Road Hyderabad 31319	India
+S2_00222	Solutions Hub Vision	277 44 Industrial Road Sydney 82214	Australia
+S2_00354	Royal World Agriculture	350 115 MG Road Hyderabad 97241	India
+S2_00307	Prime  Bridge  Foods	598 47 Park Street, Chicago 11296	United States
+S2_00322	Sunrise  World  Foods	17 137 Industrial Road, Coimbatore 11738	India
+S2_00092	vision point healthcare	230 23 Industrial Rd., Brisbane 81934	Australia
+S2_00698	Metro Spark Construction	108 112 Industrial Road, Chicago 87852	United States
+S2_00565	Golden Link Traders	331 6 Park Street, Singapore 92791	Singapore
+S2_00356	Bright  World  Agriculture	61 106 Park Street, Melbourne 80907	Australia
+S2_00515	Golden Vista Foods	913 13 Main Road, Sydney 34966	Australia
+S2_00133	Smart  Tech  Agriculture	34  35  Park  Street,  Singapore  85218	Singapore
+S2_00488	Unity Link Construction	967 33 Market Road, Austin 87272	United States
+S2_00691	Bright Link Agriculture	174 63 Lake Road, Sydney 67808	Australia
+S2_00338	Solutions Core Silver	574 23 Park Street Manchester 98850	United Kingdom
+S2_00477	Nova Works Technologies	500 90 Lake Road, Boston 53166	United States
+S2_00583	Nova Wave Foods	425 104 MG Road, Singapore 96121	Singapore
+S2_00421	silver mart traders	201 12 Central Ave, London 16087	United Kingdom
+S2_00162	BLUE HUB TRADERS	48 43 Central Ave., Bangalore 46614	India
+S2_00221	Ever Mart Solutio	275 19 Market Road, Sydney 27094	Australia
+S2_00546	Golden Nest Foods	680 94 Central Avenue, Manchester 15379	United Kingdom
+S2_00491	Silver Nest Agriculture	964 59 Market Road, Birmingham 32798	United Kingdom
+S2_00349	Urban World Manufacturing	289 91 Park St, Boston 38568	United States
+S2_00390	BLUE EDGE ELECTRONICS	661 47 Lake Road, Birmingham 55086	United Kingdom
+S2_00624	Global Craft Manufacturing	143 35 Central Avenue, Birmingham 19699	United Kingdom
+S2_00453	Alpha Mart Construction	19 8 Market Road, Pune 27061	India
+S2_00291	GOLDEN WORKS FINANCE	630 115 MG Road, Hyderabad 65325	India
+S2_00651	Nova Hub Manufacturing	904 17 Central Avenue, Chicago 77375	United States
+S2_00690	Ever Bridge Education	640 39 Industrial Road, London 77054	United Kingdom
+S2_00600	Green Craft Healthcare	874 56 MG Road, Sydney 61085	Australia
+S2_00580	Green Peak Technologies	54 130 Lake Road, Delhi 28421	India
+S2_00306	Vertex  Craft  Healthcare	869  99  Market  Road,  Manchester  88696	United Kingdom
+S2_00447	Vision Link Manufacturing	298 81 Central Avenue, Birmingham 59682	United Kingdom
+S2_00367	Urban Vista Food	292 46 Park St, Chicago 42433	United States
+S2_00208	Ever  Star  Electronics	112  86  Lake  Road,  Singapore  19172	Singapore
+S2_00361	ALPHA SPHERE AGRICULTUR	912  28  Market  Road,  Singapore  83155	Singapore
+S2_00219	Golden  Craft  Manufacturing	905 32 Market Rd., Singapore 14667	Singapore
+S2_00130	Future Tech Finance	795 29 Central Ave, Chicago 41666	United States
+S2_00033	Smart Works Solutions	709 34 Station Rd, Boston 35148	United States
+S2_00243	Smart Vista Education	92 79 Lake Road Singapore 46724	Singapore
+S2_00052	Ever Sphere Logistic	555  54  Market  Road	Singapore
+S2_00152	future tech finance	517 91 Station Road Singapore 80300	Singapore
+S2_00613	Bright Bridge Technologies	596 38 MG Road, London 46502	United Kingdom
+S2_00696	Sunrise Star Agriculture	395 32 Main Road, Chennai 87365	India
+S2_00645	Bright Core Healthcare	793 110 Park Street, Singapore 45062	Singapore
+S2_00641	Future Tech Foods	224 25 MG Road, Chicago 67287	United States
+S2_00300	GLOBAL BRIDGE TECHNOLOGIES	399 88 Industrial Rd, Austin 62067	United States
+S2_00172	Prime Wave Finance	568 27 Lake Road, Melbourne 28608	Australia
+S2_00414	Blu Star Foods	474  97  Main  Road,  Manchester  61002	United Kingdom
+S2_00582	Prime Link Electronics	155 86 Park Street, Coimbatore 40037	India
+S2_00642	Blue Field Education	821 140 Central Avenue, Singapore 19899	Singapore
+S2_00631	Golden Spark Construction	227 40 Central Avenue, Singapore 31660	Singapore
+S2_00552	Unity Mart Education	930 94 MG Road, Sydney 74572	Australia
+S2_00137	Vertex  Sphere  Foods	659 107 Industrial Road Manchester 90958	United Kingdom
+S2_00525	Metro Mart Solutions	321 10 Market Road, Brisbane 16255	Australia
+S2_00457	Smart World Foods	682 108 Park Street, New York 18231	United States
+S2_00406	green wave education	520 91 Park St.	Australia
+S2_00220	METRO STAR HEALTHCARE	343 98 Lake Rd	Australia
+S2_00255	ALPHA HUB LOGISTICS	74  46  Central  Avenue,  Birmingham  93942	United Kingdom
+S2_00389	Alpha  Sphere  Agriculture	104 84 Park Street, London 12192	United Kingdom
+S2_00026	SUNRISE BRIDGE TECHNOLOGIE	882  77  Main  Road,  Singapore  52549	Singapore
+S2_00190	Sunrise Link Technology	664 64 Lake Road, Coimbatore 50364	India
+S2_00697	Green Point Electronics	483 69 Lake Road, Boston 87881	United States
+S2_00138	Royal Craft Solution	759 120 Main Rd., Singapore 42900	Singapore
+S2_00259	UNITY PEAK FINANCE	31 97 MG Road	Australia
+S2_00249	Unity Star Food	574 13 MG Road Manchester 51948	United Kingdom
+S2_00118	Solutions Sphere Nova	771 129 MG Road, Birmingham 50290	United Kingdom
+S2_00059	SUNRISE FIELD FINANCE	87 21 Lake Rd., Singapore 96416	Singapore
+S2_00344	Finance Edge Metro	166 70 Industrial Road Chicago 53177	United States
+S2_00274	EVER CRAFT HEALTHCARE	661 20 Lake Rd, Delhi 10439	India
+S2_00396	metro spark agriculture	22  109  Lake  Road,  Chicago  67281	United States
+S2_00090	METRO MART TECHNOLOGIES	293 83 Central Avenue, Hyderabad 45012	India
+S2_00559	Nova Field Education	717 104 MG Road, London 73604	United Kingdom
+S2_00405	Bright Field Foods	115 35 Lake Road Singapore 96035	Singapore
+S2_00320	Prime  Bridge  Education	186 111 Market Rd., New York 60189	United States
+S2_00324	prim edge traders	694 18 MG Road Singapore 40117	Singapore
+S2_00510	Bright Wave Foods	715 93 Market Road, London 96856	United Kingdom
+S2_00296	vertex spark agriculture	305  70  MG  Road,  Sydney  93694	Australia
+S2_00699	Bright Craft Manufacturing	320 148 Main Road, Manchester 81018	United Kingdom
+S2_00311	Prime Bridge Technology	133 9 Market Road Austin 83576	United States
+S2_00469	Future Peak Electronics	649 12 Main Road, Austin 66867	United States
+S2_00192	Nova Wav Foods	996  87  Lake  Road,  Bangalore  34371	India
+S2_00077	alph field electronics	583 111 Station Rd, London 63983	United Kingdom
+S2_00634	Nova Link Foods	777 114 Market Road, Boston 59852	United States
+S2_00079	Ever  Bridge  Electronics	315  116  Park  Street,  Sydney  38229	Australia
+S2_00504	Nova Peak Construction	161 149 Station Road, Chennai 64093	India
+S2_00028	Metro Star Solutions	709 99 Central Ave., Birmingham 12118	United Kingdom
+S2_00449	Royal Link Electronics	691 134 Market Road, Brisbane 40740	Australia
+S2_00170	GREEN VISTA TRADERS	40  120  MG  Road,  Sydney  37236	Australia
+S2_00410	SMART WAVE TRADERS	673 123 Station Rd, Singapore 78953	Singapore
+S2_00388	Gree Sphere Agriculture	593  50  Industrial  Road,  Manchester  75127	United Kingdom
+S2_00293	Vision Core Agriculture	602 66 Park St, Pune 48361	India
+S2_00512	Metro Star Solutions	195 84 Main Road, New York 69584	United States
+S2_00468	Vision Point Healthcare	178 36 Park Street, Brisbane 54082	Australia
+S2_00261	Blue  Edge  Logistics	364 33 Main Road, Coimbatore 73373	India
+S2_00539	Alpha Works Solutions	955 125 Main Road, Pune 80872	India
+S2_00107	NOVA STAR TECHNOLOGIES	30 135 MG Road, Hyderabad 55100	India
+S2_00471	Future Bridge Traders	387 52 Station Road, Sydney 52317	Australia
+S2_00500	Royal Craft Traders	999 6 Main Road, Manchester 29668	United Kingdom
+S2_00207	nova mart agriculture	407 120 Park Street, Bangalore 73745	India
+S2_00360	BRIGHT WORLD HEALTHCARE	978 48 Industrial Rd, New York 53988	United States
+S2_00012	Bright Wave Foods	52  75  Industrial  Road	United States
+S2_00327	Technologies Hub Urban	602 2 Main Rd, Brisbane 73456	Australia
+S2_00401	Green Wave Logistic	369 79 Industrial Road, London 88109	United Kingdom
+S2_00275	Manufacturing Field Nova	524 127 Lake Road Melbourne 64724	Australia
+S2_00460	Blue Tech Construction	278 89 Main Road, Austin 63325	United States
+S2_00411	alpha sphere solutions	372 60 Central Ave	India
+S2_00004	Sunrise  Field  Traders	507 27 Main Road, Brisbane 25849	Australia
+S2_00075	Urba Point Education	232 86 MG Rd., Chennai 61295	India
+S2_00234	prime tech agriculture	73 100 Market Rd., Birmingham 10462	United Kingdom
+S2_00167	future mart agriculture	358  71  Market  Road,  Singapore  49121	Singapore
+S2_00239	SMAR BRIDGE SOLUTIONS	542 112 Lake Road, Sydney 66080	Australia
+S2_00109	Ever Wave Manufacturing	914 130 Main Road Chicago 15512	United States
+S2_00212	Gree Vista Construction	830 85 Station Rd, Singapore 25326	Singapore
+S2_00352	Global Edge Traders	528 49 Lake Rd., Chicago 86267	United States
+S2_00286	Urban Craft Construction	303 128 Market Rd, Melbourne 79889	Australia
+S2_00194	Ever Tech Construction	897 46 Lake Road Birmingham 29335	United Kingdom
+S2_00532	Blue Field Healthcare	973 101 Station Road, Singapore 33291	Singapore
+S2_00008	ALPHA WORKS MANUFACTURING	89 54 MG Road, Sydney 57128	Australia
+S2_00195	Agricultur Craft Alpha	157 16 Industrial Road, Melbourne 23019	Australia
+S2_00382	BRIGHT MART FOODS	41 117 Industrial Rd, Chennai 51337	India
+S2_00153	smart sphere technologies	673  72  Central  Avenue,  Singapore  21944	Singapore
+S2_00002	Bright Point Traders	74 67 Lake Road, Singapore 43634	Singapore
+S2_00262	Nova Mart Education	117 108 Lake Rd, Sydney 28154	Australia
+S2_00066	Silver Core Agriculture	31  144  Market  Road	United Kingdom
+S2_00110	Golden Tec Manufacturing	429  145  Main  Road,  Manchester  58941	United Kingdom
+S2_00682	Sunrise Mart Healthcare	478 126 Market Road, London 32115	United Kingdom
+S2_00014	METRO MART TRADERS	305 124 Central Ave., Birmingham 95220	United Kingdom
+S2_00431	Alpha Link Agriculture	355 4 Central Avenue, Hyderabad 59547	India
+S2_00103	global craft technologies	622 100 Industrial Road, Singapore 23944	Singapore
+S2_00370	Future Spark Healthcar	427 107 Industrial Rd, Austin 69058	United States
+S2_00482	Global Hub Agriculture	512 74 Lake Road, Manchester 86815	United Kingdom
+S2_00448	Vertex Nest Foods	49 28 Industrial Road, London 74273	United Kingdom
+S2_00001	Sunrise  Point  Manufacturing	436 54 Station Rd., Singapore 79401	Singapore
+S2_00184	urba craft education	306 56 Industrial Road New York 35837	United States
+S2_00086	Metro Point Agricultur	906  46  Industrial  Road,  Singapore  17617	Singapore
+S2_00650	Blue Nest Logistics	488 94 MG Road, Singapore 27082	Singapore
+S2_00606	Prime Mart Solutions	52 14 Industrial Road, Birmingham 95559	United Kingdom
+S2_00273	global world education	832 88 Lake Rd., Singapore 66917	Singapore
+S2_00030	Nova  Craft  Construction	112 141 Market Rd., London 39143	United Kingdom
+S2_00409	Logistics Tech Alpha	89  5  Main  Road,  New  York  16993	United States
+S2_00151	Eve Nest Manufacturing	269 94 Main Road Chicago 31692	United States
+S2_00237	PRIME MART FINANCE	978 109 Industrial Road, Bangalore 95982	India
+S2_00687	Sunrise Star Technologies	667 31 Market Road, Mumbai 44540	India
+S2_00622	Prime Spark Logistics	756 50 Market Road, Chennai 50849	India
+S2_00348	Green Spark Trading	877 31 Station Road, Boston 28575	United States
+S2_00188	SILVER WORLD EDUCATION	609  65  Central  Avenue	United Kingdom
+S2_00011	Prime Spark Foo	23 57 Park St, Brisbane 69839	Australia
+S2_00668	Smart Link Construction	459 52 Main Road, Melbourne 68554	Australia
+S2_00612	Smart Hub Foods	876 143 MG Road, Manchester 69780	United Kingdom
+S2_00023	ROYAL STAR SOLUTIONS	640 124 Lake Rd., Boston 89967	United States
+S2_00183	Golden Edge Solutio	716 93 Lake Rd., Mumbai 62165	India
+S2_00404	Royal Hub Logistics	424 40 Main Rd., Birmingham 14623	United Kingdom
+S2_00122	Global  Craft  Finance	752 71 Market Rd, New York 84632	United States
+S2_00592	Sunrise World Manufacturing	39 15 Park Street, Boston 63806	United States
+S2_00218	bright wave healthcare	661 40 Central Avenue	Australia
+S2_00671	Vision Hub Foods	914 17 Lake Road, London 29003	United Kingdom
+S2_00383	metro vist electronics	514  114  Central  Avenue,  New  York  43299	United States
+S2_00384	UNITY SPHERE MANUFACTURING	762 94 MG Road, Sydney 52065	Australia
+S2_00581	Ever Works Solutions	189 120 Main Road, Singapore 86898	Singapore
+S2_00168	Alpha Lin Technologies	350 58 Industrial Rd, Manchester 67989	United Kingdom
+S2_00637	Silver Wave Electronics	543 145 Main Road, Birmingham 38800	United Kingdom
+S2_00258	Technologies Spark Blue	484 49 MG Rd, Boston 52417	United States
+S2_00305	Blue  Mart  Construction	948 54 Station Rd., Austin 50849	United States
+S2_00540	Ever Link Education	714 28 Market Road, Melbourne 57047	Australia
+S2_00053	Vertex  Mart  Technologies	694 67 Market Road, Singapore 19261	Singapore
+S2_00685	Golden Craft Agriculture	347 113 Main Road, Singapore 72619	Singapore
+S2_00369	GLOBAL SPHERE MANUFACTURING	53 125 Market Road, Chennai 80173	India
+S2_00644	Golden Edge Finance	323 54 Industrial Road, New York 59548	United States
+S2_00226	Healthcare Point Green	775 9 Park Street, Delhi 88135	India
+S2_00386	Traders Spark Future	952 14 Station Rd., Manchester 41445	United Kingdom
+S2_00458	Global Vista Manufacturing	937 122 Industrial Road, Manchester 73239	United Kingdom
+S2_00280	vision nest logistic	823 142 Lake Rd, Sydney 83667	Australia
+S2_00164	royal bridge construction	829  87  Lake  Road,  Brisbane  31473	Australia
+S2_00517	Blue Mart Education	232 55 Lake Road, Brisbane 79000	Australia
+S2_00224	Green  Vista  Construction	314 62 Central Avenue, Sydney 77507	Australia
+S2_00599	Blue Sphere Manufacturing	617 141 Main Road, New York 86865	United States
+S2_00313	Royal World Education	191 71 Market Rd., Chicago 30527	United States
+S2_00073	UNITY PEAK FINANCE	933 125 Lake Rd, Birmingham 91657	United Kingdom
+S2_00576	Prime Spark Finance	755 11 Lake Road, Brisbane 57260	Australia
+S2_00445	Vision Edge Electronics	388 109 Station Road, Boston 66076	United States
+S2_00654	Global Nest Technologies	419 114 Market Road, Chicago 85371	United States
+S2_00662	Blue Core Technologies	590 120 Industrial Road, Birmingham 72337	United Kingdom
+S2_00472	Smart Bridge Traders	759 99 Station Road, Sydney 46354	Australia
+S2_00098	Metro Point Technologies	929 10 Market Rd., Sydney 10941	Australia
+S2_00326	Trader Star Vertex	42  78  MG  Road,  Brisbane  40462	Australia
+S2_00570	Global Spark Electronics	649 138 Central Avenue, London 45810	United Kingdom
+S2_00120	Green  Peak  Technologies	923 12 Park Street Singapore 81765	Singapore
+S2_00211	Healthcare Edge Green	127 115 MG Road, Singapore 74143	Singapore
+S2_00104	Finance World Sunrise	289  17  Central  Avenue	India
+S2_00636	Ever Bridge Finance	915 91 Park Street, Bangalore 80969	India
+S2_00040	Vision Core Technology	214 71 Station Road, Mumbai 36201	India
+S2_00241	Prime  Sphere  Construction	611 1 Central Avenue Birmingham 14355	United Kingdom
+S2_00271	Vision Link Finance	96  66  Lake  Road,  Pune  55857	India
+S2_00035	Vertex Poin Technology	848 113 Station Road, Pune 55446	India
+S2_00476	Urban Tech Foods	974 38 Station Road, Chicago 82089	United States
+S2_00159	Metro Tech Logistics	790 139 Lake Rd, London 38436	United Kingdom
+S2_00250	Logistics Mart Prime	447 13 Station Rd.	United States
+S2_00558	Smart Point Traders	675 36 Central Avenue, Bangalore 98487	India
+S2_00548	Blue Vista Foods	225 28 Lake Road, Melbourne 72240	Australia
+S2_00317	Electronics Vista Royal	799 89 Market Road, Singapore 77075	Singapore
+S2_00266	Golden  Bridge  Electronics	363 94 MG Road Brisbane 48026	Australia
+S2_00334	Vertex Peak Finance	250 21 Park Street, Melbourne 88881	Australia
+S2_00213	Electronics Core Urban	935 27 Park Street Singapore 17184	Singapore
+S2_00616	Sunrise World Electronics	907 61 Lake Road, Brisbane 10937	Australia
+S2_00199	Nova Sphere Technologies	99 27 Industrial Rd., Mumbai 96452	India
+S2_00193	Healthcare Edge Urba	629 144 Industrial Road Hyderabad 65288	India
+S2_00166	Golden  Star  Construction	423  100  Central  Avenue,  Coimbatore  38676	India
+S2_00392	Urban Nest Trader	56 91 Market Road, Melbourne 78923	Australia
+S2_00010	Gree Craft Food	522 27 Station Road Chicago 89833	United States
+S2_00174	Vertex Pea Education	782 42 Industrial Road Brisbane 94862	Australia
+S2_00198	Finance Wave Vision	132 58 Central Ave, Brisbane 19366	Australia
+S2_00140	Bright Works Trading	999  68  Main  Road,  London  28714	United Kingdom
+S2_00652	Unity Works Traders	55 90 Industrial Road, Melbourne 80790	Australia
+S2_00428	Silver Works Agriculture	289 40 Main Road, New York 86233	United States
+S2_00630	Green Field Technologies	260 64 Market Road, Manchester 97929	United Kingdom
+S2_00516	Metro Mart Agriculture	490 10 Market Road, Singapore 53413	Singapore
+S2_00700	Alpha Star Education	110 82 Park Street, Boston 63732	United States
+S2_00666	Vertex Edge Technologies	960 11 Station Road, Singapore 70912	Singapore
+S2_00659	Unity Nest Traders	528 2 Main Road, Manchester 86825	United Kingdom
+S2_00402	URBAN HUB CONSTRUCTION	490 63 Station Rd, Singapore 42524	Singapore
+S2_00206	Smart  Nest  Education	631 59 Station Road, Singapore 31917	Singapore
+S2_00426	Finance Field Urban	238  38  Industrial  Road,  Chicago  58685	United States
+S2_00359	Traders Vista Prime	169  135  Park  Street,  Chicago  56481	United States
+S2_00617	Green Works Traders	635 95 Park Street, Brisbane 23128	Australia
+S2_00676	Royal Works Agriculture	874 142 Industrial Road, Singapore 86208	Singapore
+S2_00378	Prime Craft Technologies	441 43 Station Rd, Mumbai 32369	India
+S2_00063	Future  Edge  Traders	275 6 Park St, Boston 45634	United States
+S2_00251	Solutions Peak Global	150  107  Park  Street,  Bangalore  59179	India
+S2_00312	GREEN CRAFT FOODS	233 29 Market Road Manchester 82071	United Kingdom
+S2_00048	Golden Bridge Finance	413 97 Lake Rd, London 84165	United Kingdom
+S2_00060	Logistics Peak Vertex	537 112 Central Ave., Melbourne 36136	Australia
+S2_00485	Prime Mart Solutions	128 28 MG Road, Austin 24318	United States
+S2_00446	Royal Field Foods	485 117 Station Road, Singapore 63816	Singapore
+S2_00674	Nova Works Technologies	122 92 Market Road, Austin 35637	United States
+S2_00628	Blue Sphere Finance	931 58 Lake Road, Delhi 81041	India
+S2_00450	Sunrise Field Logistics	766 94 Industrial Road, Singapore 51034	Singapore
+S2_00661	Ever Bridge Construction	642 47 Park Street, London 52144	United Kingdom
+S2_00018	Blue Mart Mfg	325 102 Market Road	India
+S2_00228	Alpha  Mart  Education	53 137 Market Road Chennai 53216	India
+S2_00081	Bright Nest Electronic	115 96 Central Ave, Boston 94160	United States
+S2_00680	Metro Field Finance	696 96 Lake Road, Chicago 41529	United States
+S2_00657	Urban Point Construction	693 60 Lake Road, Austin 50951	United States
+S2_00489	Sunrise Point Foods	224 32 Market Road, Brisbane 50776	Australia
+S2_00289	SMART FIELD HEALTHCARE	157 31 Main Rd., Singapore 87113	Singapore
+S2_00020	urban wave solutions	569 136 Main Road, Melbourne 18406	Australia
+S2_00088	VISION MART CONSTRUCTION	755  56  Central  Avenue,  Birmingham  16022	United Kingdom
+S2_00381	Royal  Mart  Education	525  122  Industrial  Road,  Brisbane  47855	Australia
+S2_00062	Healthcare Point Vision	618 128 Market Road, Pune 76105	India
+S2_00242	Nova  Vista  Solutions	481 15 MG Rd, Delhi 72439	India
+S2_00082	metro vista financ	461 135 Main Rd, London 98411	United Kingdom
+S2_00049	Metro World Mfg	385  78  Market  Road,  Birmingham  89397	United Kingdom
+S2_00013	Urban Poin Traders	942 126 Park Street, New York 93795	United States
+S2_00340	EVER WAVE CONSTRUCTION	386 74 MG Rd., Birmingham 41292	United Kingdom
+S2_00007	Nova  Point  Foods	190  119  Central  Avenue,  Melbourne  61137	Australia
+S2_00202	Metro  Nest  Electronics	341  20  Park  Street,  Mumbai  37822	India
+S2_00588	Blue Peak Construction	160 98 Main Road, Austin 53964	United States
+S2_00638	Smart Peak Electronics	805 143 Park Street, Austin 37731	United States
+S2_00557	Sunrise World Logistics	447 107 Central Avenue, Chicago 68015	United States
+S2_00084	FUTURE POINT TECHNOLOGIES	857  106  Park  Street,  Manchester  49646	United Kingdom
+S2_00187	Vertex  Point  Technologies	137 111 Station Rd., Birmingham 60909	United Kingdom
+S2_00415	royal sphere manufacturing	558  121  Station  Road,  Boston  49102	United States
+S2_00434	Urban Bridge Electronics	949 125 Industrial Road, New York 70967	United States
+S2_00647	Royal Mart Construction	419 48 Main Road, Singapore 73032	Singapore
+S2_00054	Agriculture Craft Golden	506 102 Park St, Manchester 22535	United Kingdom
+S2_00346	Metro Point Trading	283 107 Industrial Road London 55972	United Kingdom
+S2_00041	Vertex  Bridge  Manufacturing	705  67  Central  Avenue,  Singapore  26456	Singapore
+S2_00442	Silver Tech Traders	446 106 Station Road, Singapore 61089	Singapore
+S2_00480	Golden World Foods	423 149 Park Street, Singapore 18421	Singapore
+S2_00649	Global Mart Foods	809 9 Central Avenue, Austin 11477	United States
+S2_00335	Alpha Work Mfg	969 131 Market Rd, London 68975	United Kingdom
+S2_00236	urban tech education	887 127 MG Road London 17473	United Kingdom
+S2_00413	Construction Star Vision	26 8 Main Road, London 32085	United Kingdom
+S2_00665	Bright Vista Technologies	516 136 Industrial Road, Austin 41630	United States
+S2_00529	Prime Star Healthcare	884 58 Station Road, Birmingham 69931	United Kingdom
+S2_00094	Prime  Spark  Electronics	291  128  Lake  Road,  Singapore  20032	Singapore
+S2_00089	Manufacturing Core Bright	459 146 Industrial Rd., Pune 74791	India
+S2_00160	Prime Field Food	368 82 Central Avenue, Singapore 46877	Singapore
+S2_00068	silver link logistics	38 31 MG Rd, Mumbai 81050	India
+S2_00121	FUTURE CRAFT AGRICULTURE	359 61 Park St., Delhi 10420	India
+S2_00496	Alpha Field Healthcare	856 140 Industrial Road, Brisbane 29368	Australia
+S2_00330	Agriculture Mart Futur	268 65 Park St., Hyderabad 25918	India
+S2_00253	Finance Works Metro	474  73  Central  Avenue,  Singapore  59315	Singapore
+S2_00595	Urban Star Manufacturing	105 3 Main Road, Pune 36685	India
+S2_00314	Foods Point Sunrise	897 126 Lake Road London 98508	United Kingdom
+S2_00379	Global  Wave  Education	796 48 Main Road Chennai 87607	India
+S2_00119	Ever Mart Electronic	667 108 Station Road, Manchester 40490	United Kingdom
+S2_00545	Vertex Hub Solutions	178 103 Lake Road, Boston 74181	United States
+S2_00664	Metro Vista Traders	202 33 Park Street, London 78782	United Kingdom
+S2_00203	silver mart agriculture	236 146 Central Ave, London 74699	United Kingdom
+S2_00246	ALPHA LINK LOGISTICS	619 43 Market Rd., Singapore 42368	Singapore
+S2_00463	Green Point Agriculture	646 128 Main Road, New York 68415	United States
+S2_00141	BRIGH TECH TECHNOLOGIES	109 2 Industrial Rd, Brisbane 89590	Australia
+S2_00541	Blue Mart Agriculture	992 109 Market Road, Chicago 41311	United States
+S2_00333	unity point agriculture	106 114 Market Rd., Pune 10182	India
+S2_00518	Nova Spark Healthcare	924 91 Park Street, Austin 68749	United States
+S2_00332	ROYAL NEST AGRICULTURE	977 93 Park St., Delhi 18331	India
+S2_00483	Future Core Healthcare	76 71 Main Road, Brisbane 94064	Australia
+S2_00229	Sunrise  Sphere  Traders	208  100  Central  Avenue,  Singapore  68827	Singapore
+S2_00006	Logistics Hub Urban	540 101 Park St	Australia
+S2_00215	Prime Bridge Traders	32 65 Park Street	Singapore
+S2_00425	ROYAL SPHERE MANUFACTURING	546 19 MG Rd., Brisbane 35612	Australia
+S2_00227	Solution Point Royal	540 147 Main Road Birmingham 34553	United Kingdom
+S2_00572	Silver Link Solutions	569 31 Lake Road, Austin 50708	United States
+S2_00181	Golden  World  Logistics	909 44 Main Road New York 27184	United States
+S2_00127	PRIM NEST TRADERS	900 26 Station Road	United States
+S2_00265	Nova Bridge Manufacturing	167 5 Station Road, Singapore 57106	Singapore
+S2_00078	Urban Sphere Construction	527 63 Park Street Bangalore 63074	India
+S2_00146	Vertex  Star  Construction	701  132  Main  Road,  Bangalore  74301	India
+S2_00297	UNITY TECH TRADERS	969 37 Main Road Bangalore 59619	India
+S2_00145	Traders Point Unity	149  136  Market  Road,  Delhi  61661	India
+S2_00097	Bright Star Electronic	762 130 Park Street Singapore 98677	Singapore
+S2_00279	Future Works Logistics	669  101  Park  Street,  Manchester  82861	United Kingdom
+S2_00368	GLOBAL HUB AGRICULTURE	92 74 Main Road Pune 10510	India
+S2_00678	Golden Peak Foods	622 71 Lake Road, Hyderabad 23237	India
+S2_00391	Green  Peak  Education	743 129 Main Road, Singapore 89725	Singapore
+S2_00507	Ever Craft Agriculture	913 30 Park Street, Boston 53431	United States
+S2_00522	Prime Edge Finance	423 107 Station Road, Birmingham 85712	United Kingdom
+S2_00318	unity field financ	117 116 Main Rd., Singapore 78980	Singapore
+S2_00385	Bright  Edge  Manufacturing	755 147 Park St., Brisbane 25718	Australia
+S2_00156	Silver  Point  Manufacturing	500 110 Industrial Rd., New York 39742	United States
+S2_00597	Ever Mart Solutions	371 85 Lake Road, Austin 28121	United States
+S2_00571	Royal Tech Education	504 107 Station Road, Manchester 50130	United Kingdom
+S2_00039	SILVER FIELD HEALTHCARE	501  77  MG  Road,  Manchester  18564	United Kingdom
+S2_00439	Nova Star Technologies	265 71 MG Road, Singapore 35205	Singapore
+S2_00499	Global Star Finance	442 108 Park Street, New York 94281	United States
+S2_00432	Global Mart Manufacturing	596 70 Station Road, Singapore 44011	Singapore
+S2_00099	BRIGHT POINT ELECTRONIC	670 128 Station Road, Chicago 67647	United States
+S2_00608	Royal Field Healthcare	412 143 Park Street, London 37344	United Kingdom
+S2_00036	Ever Nest Logistics	182 34 MG Rd., Sydney 68128	Australia
+S2_00569	Blue World Education	109 96 Lake Road, Manchester 74903	United Kingdom
+S2_00527	Vertex Works Electronics	639 25 MG Road, Bangalore 76768	India
+S2_00611	Metro Bridge Technologies	303 16 Lake Road, Austin 84707	United States
+S2_00302	vision wave traders	818  105  MG  Road,  Boston  31900	United States
+S2_00393	Nova Tech Foods	372 93 Station Road, Singapore 93160	Singapore
+S2_00310	Blue Peak Manufacturing	523 23 Lake Rd., Hyderabad 97215	India
+S2_00508	Metro Peak Solutions	560 108 Park Street, Singapore 19412	Singapore
+S2_00196	Metro Tech Healthcare	307 61 MG Road	United Kingdom
+S2_00656	Metro Peak Construction	958 10 Industrial Road, Singapore 50118	Singapore
+S2_00270	alpha field foods	110  106  Lake  Road,  Singapore  62740	Singapore
+S2_00029	Vision Works Finance	215 90 Main Road Pune 99467	India
+S2_00032	bright craf agriculture	955 88 Station Rd., London 10825	United Kingdom
+S2_00177	royal tech logistics	667 144 Station Road, New York 24973	United States
+S2_00526	Future Spark Agriculture	689 15 Main Road, Singapore 84510	Singapore
+S2_00278	Blue Wave Construction	640 150 Station Rd., Boston 61808	United States
+S2_00112	Education Spark Green	860 6 Central Ave, London 83256	United Kingdom
+S2_00519	Green Field Foods	887 110 Central Avenue, Singapore 50608	Singapore
+S2_00620	Bright Mart Electronics	37 102 Station Road, Manchester 30398	United Kingdom
+S2_00129	Smart  Tech  Technologies	842 114 Market Road Melbourne 95462	Australia
+S2_00672	Future Spark Agriculture	535 93 Lake Road, Coimbatore 26758	India
+S2_00623	Bright Point Education	279 27 Park Street, Birmingham 43407	United Kingdom
+S2_00669	Metro Nest Healthcare	399 20 Main Road, Austin 69735	United States
+S2_00667	Unity Tech Agriculture	400 89 Market Road, Brisbane 40464	Australia
+S2_00377	gree star electronics	137 46 Main Road, Manchester 48501	United Kingdom
+S2_00443	Global Vista Agriculture	569 122 Station Road, Brisbane 83318	Australia
+S2_00398	Smart Craft Manufacturing	197 107 MG Road, Singapore 39102	Singapore
+S2_00131	Traders World Silver	98 95 Park St, London 39039	United Kingdom
+S2_00438	Global Core Logistics	673 34 Industrial Road, Sydney 48235	Australia
+S2_00673	Vision Bridge Solutions	511 46 Main Road, Singapore 14561	Singapore
+S2_00464	Urban World Finance	248 24 Lake Road, New York 89814	United States
+S2_00573	Green Spark Traders	375 75 Park Street, Manchester 20386	United Kingdom
+S2_00267	green field logistics	324  23  Main  Road,  Pune  62318	India
+S2_00180	unity nest agriculture	127  133  MG  Road,  Melbourne  58978	Australia
+S2_00416	Logistics Hub Global	294 45 Market Road, Delhi 73447	India
+S2_00693	Future Core Electronics	513 137 Market Road, Austin 98912	United States
+S2_00646	Royal Sphere Foods	372 77 Park Street, London 16739	United Kingdom
+S2_00679	Alpha Nest Agriculture	126 43 Industrial Road, Birmingham 34888	United Kingdom
+S2_00043	Ever Tech Foods	459  115  Station  Road	United Kingdom
+S2_00350	unity peak technologies	968 69 Central Avenue, Sydney 66700	Australia
+S2_00339	Nova  Wave  Electronics	20 127 Main Road	India
+S2_00551	Urban Hub Education	482 4 Market Road, Chennai 45455	India
+S2_00038	VERTEX SPHERE TRADERS	748 73 Station Rd., Birmingham 45521	United Kingdom
+S2_00420	global mart construction	89 79 Park Street Melbourne 94584	Australia
+S2_00648	Global Craft Foods	945 34 Main Road, Singapore 88908	Singapore
+S2_00689	Prime Point Logistics	368 32 Lake Road, Melbourne 22690	Australia
+S2_00601	Future Field Traders	373 64 Main Road, Singapore 76739	Singapore
+S2_00692	Vision Sphere Manufacturing	888 77 MG Road, Chennai 56409	India
+S2_00604	Global Sphere Construction	445 127 MG Road, Hyderabad 33064	India
+S2_00694	Royal Craft Foods	573 148 Industrial Road, Bangalore 10190	India
+S2_00579	Smart Peak Logistics	823 19 Lake Road, Mumbai 84022	India
+S2_00176	Electronics Worl Bright	464 110 Industrial Road, Boston 91724	United States
+S2_00144	Metro Spark Logistics	650  123  Park  Street,  Pune  56469	India
+S2_00074	BRIGHT SPARK CONSTRUCTION	36 90 Industrial Rd, Mumbai 75503	India
+S2_00400	VISION COR TRADERS	68  47  Central  Avenue,  Birmingham  28385	United Kingdom
+S2_00126	Global Mart Construction	67 55 MG Rd, Melbourne 46698	Australia
+S2_00329	Global Craft Trading	193 135 Park St., New York 50416	United States
+S2_00046	Sunrise Field Technologies	13  39  Industrial  Road,  Singapore  96734	Singapore
+S2_00143	Prime  World  Traders	519 79 Station Road Austin 40707	United States
+S2_00615	Alpha Spark Foods	68 27 Park Street, Pune 27328	India
+S2_00543	Silver Mart Construction	959 21 Market Road, Brisbane 20755	Australia
+S2_00093	blue cor traders	203 61 Lake Rd., Delhi 69767	India
+S2_00210	alpha vista solutions	281 13 Industrial Road, Singapore 52927	Singapore
+S2_00505	Urban Wave Healthcare	795 32 Market Road, Melbourne 80187	Australia
+S2_00364	Healthcare Mart Silver	540 87 Station Rd, Birmingham 35883	United Kingdom
+S2_00165	EVER SPARK FOODS	823  107  MG  Road,  Hyderabad  64221	India
+S2_00528	Silver Craft Solutions	7 110 Central Avenue, Singapore 14043	Singapore
+S2_00301	vision tech electronics	691 25 Lake Road, Birmingham 97835	United Kingdom
+S2_00494	Smart Core Solutions	449 75 Market Road, Sydney 44440	Australia
+S2_00632	Royal Field Traders	592 54 Station Road, Birmingham 73089	United Kingdom
+S2_00247	Healthcare Tech Nova	530 104 Station Rd., Singapore 62979	Singapore
+S2_00015	green world manufacturing	522  37  Central  Avenue,  Austin  66505	United States
+S2_00365	urban peak manufacturing	160 83 Station Rd, Birmingham 62809	United Kingdom
+S2_00424	Blue  Star  Manufacturing	858 43 Market Road, Chennai 91923	India
+S2_00487	Urban Core Solutions	705 78 Station Road, Chicago 65576	United States
+S2_00584	Urban World Technologies	726 39 Park Street, New York 49812	United States
+S2_00276	Prime Works Finance	693  98  Market  Road	India
+S2_00345	ROYAL WAVE TRADERS	232 18 Lake Road Sydney 88329	Australia
+S2_00560	Alpha Hub Electronics	535 112 Main Road, Austin 93994	United States
+S2_00091	Finance Point Bright	202 106 Lake Road, Chennai 50913	India
+S2_00423	Smart Works Logistics	444 87 Market Rd., Birmingham 42689	United Kingdom
+S2_00625	Alpha Spark Logistics	687 28 Station Road, Singapore 98354	Singapore
+S2_00537	Bright Bridge Agriculture	638 9 Station Road, Chicago 66436	United States
+S2_00603	Blue World Logistics	58 131 Main Road, New York 91631	United States
+S2_00069	Silver Sphere Electronic	469 46 Lake Road	United Kingdom
+S2_00201	Blue Core Construction	146 118 Central Ave, London 90988	United Kingdom
+S2_00355	Future  World  Electronics	79 140 Lake Rd.	Singapore
+S2_00248	Urban  Sphere  Foods	259 95 Main Road, Mumbai 58025	India
+S2_00025	Green  Works  Traders	349 116 Park Street, Chicago 91717	United States
+S2_00607	Ever Nest Traders	988 79 Station Road, Chicago 42023	United States
+S2_00205	Electronics Field Blue	374  140  Lake  Road	Singapore
+S2_00114	Bright Core Manufacturing	668 14 MG Rd, Delhi 99565	India
+S2_00316	Silver Wave Logistics	181 20 Market Road, London 73261	United Kingdom
+S2_00375	Vision  Peak  Healthcare	278 70 Park St, Austin 59523	United States
+S2_00575	Sunrise World Healthcare	310 59 Station Road, Chicago 22745	United States
+S2_00587	Nova Craft Foods	534 138 Central Avenue, Pune 63252	India
+S2_00173	Metro  Spark  Logistics	536 88 Main Road Melbourne 14828	Australia
+S2_00034	Metro Star Logistic	927  60  Station  Road,  Austin  82457	United States
+S2_00214	SILVER POINT FOODS	517  52  Main  Road,  Brisbane  87393	Australia
+S2_00240	GLOBAL FIELD CONSTRUCTION	536 25 Lake Rd, Singapore 76506	Singapore
+S2_00534	Vertex Core Solutions	88 56 Park Street, Sydney 47792	Australia
+S2_00609	Sunrise Hub Healthcare	210 97 Industrial Road, Brisbane 43001	Australia
+S2_00686	Smart Wave Healthcare	886 81 Main Road, Singapore 98914	Singapore
+S2_00550	Blue Edge Logistics	357 29 MG Road, Brisbane 12264	Australia
+S2_00454	Sunrise Bridge Finance	317 16 Park Street, Birmingham 58561	United Kingdom
+S2_00544	Bright World Healthcare	818 104 Central Avenue, Coimbatore 24375	India
+S2_00157	golden spark trader	774 60 Central Ave, Austin 24711	United States
+S2_00535	Vision Vista Education	328 105 Station Road, Singapore 50933	Singapore
+S2_00268	Blue Craft Finance	593 81 MG Road, New York 94059	United States
+S2_00605	Royal Wave Manufacturing	459 10 Industrial Road, Brisbane 43846	Australia
+S2_00490	Prime Craft Logistics	838 149 Central Avenue, Singapore 92563	Singapore
+S2_00223	SUNRISE PEAK EDUCATION	410 82 Park St, Birmingham 48011	United Kingdom
+S2_00204	UNITY TEC TECHNOLOGIES	927  24  Station  Road,  Singapore  97516	Singapore
+S2_00660	Vertex Vista Logistics	742 135 Market Road, Singapore 72365	Singapore
+S2_00019	ROYAL WAV TECHNOLOGIES	954 77 Market Road Manchester 83715	United Kingdom
+S2_00553	Global Craft Construction	240 56 Market Road, Delhi 87442	India
+S2_00117	Green Peak Solution	103 80 Industrial Road, Melbourne 54786	Australia
+S2_00290	Metro Link Foods	945 54 Central Ave, Boston 36142	United States
+S2_00135	prime nest agricultur	725 41 Lake Road Singapore 50736	Singapore
+S2_00493	Prime Point Construction	777 145 Industrial Road, Birmingham 80221	United Kingdom
+S2_00083	Prime Mart Solutions	330 138 Main Road Singapore 69782	Singapore
+S2_00113	Ever Point Health Care	165 43 Station Rd., Sydney 48739	Australia
+S2_00456	Vision Craft Logistics	764 140 Main Road, Bangalore 66608	India
+S2_00343	urban spark education	705 149 Main Rd, Singapore 79343	Singapore
+S2_00358	Bright Craft Technologies	827  31  Station  Road,  Chicago  86964	United States
+S2_00484	Urban Bridge Manufacturing	564 10 Main Road, Birmingham 93608	United Kingdom
+S2_00627	Sunrise Sphere Electronics	928 112 Lake Road, Sydney 17498	Australia
+S2_00626	Alpha Hub Traders	653 130 Station Road, Chicago 52353	United States
+S2_00589	Nova Vista Logistics	888 52 Central Avenue, Sydney 29040	Australia
+S2_00618	Bright Sphere Finance	789 139 Lake Road, Mumbai 35492	India
+S2_00380	Smart Link Foods	531  36  Station  Road,  London  21092	United Kingdom
+S2_00578	Royal Works Logistics	175 45 Central Avenue, New York 66185	United States
+S2_00466	Bright Star Construction	286 147 Industrial Road, Birmingham 45877	United Kingdom
+S2_00675	Ever Craft Foods	651 3 Industrial Road, New York 55968	United States
+S2_00331	Smart  Peak  Foods	229 53 Station Rd, Brisbane 43490	Australia
+S2_00495	Smart Link Education	5 2 MG Road, Chicago 16836	United States
+S2_00417	smar point solutions	57 74 Central Avenue, Singapore 83010	Singapore
+S2_00217	global nest electronics	342 139 Lake Rd	Australia
+S2_00663	Sunrise Works Finance	58 51 Industrial Road, Mumbai 27464	India
+S2_00688	Urban Spark Manufacturing	973 129 MG Road, Bangalore 10856	India
+S2_00455	Golden Link Education	571 32 Main Road, Coimbatore 60360	India
+S2_00441	Alpha Peak Traders	177 32 Main Road, Manchester 80968	United Kingdom
+S2_00567	Urban Hub Traders	834 86 Station Road, Manchester 56729	United Kingdom
+S2_00080	Green  Bridge  Agriculture	955  20  Industrial  Road,  Melbourne  26500	Australia
+S2_00568	Global Core Technologies	654 17 Main Road, Boston 53029	United States
+S2_00321	Urban  Works  Foods	55  39  MG  Road,  Boston  48334	United States
+S2_00163	Traders Sphere Metro	932 101 Station Rd, Bangalore 72318	India
+S2_00486	Royal Hub Finance	516 75 Market Road, Brisbane 86478	Australia
+S2_00123	Vertex Core Traders	69 46 Industrial Road London 79515	United Kingdom
+S2_00186	Finance Sphere Ever	975 15 Central Ave, Austin 13385	United States
+S2_00256	Global Hub Food	999 28 MG Road Boston 46646	United States
+S2_00085	Ever  World  Healthcare	707 99 Industrial Rd., London 61215	United Kingdom
+S2_00435	Alpha Craft Finance	544 62 Lake Road, Singapore 37333	Singapore
+S2_00061	VERTEX STAR FINANCE	100 104 Station Rd., Singapore 42901	Singapore
+S2_00655	Urban Craft Technologies	191 50 Park Street, Sydney 73324	Australia
+S2_00148	golden hub healthcare	780 140 Central Avenue, Singapore 33227	Singapore
+S2_00179	Global Tech Agriculture	612  4  Central  Avenue,  Melbourne  73355	Australia
+S2_00284	metro tech food	878 42 Central Ave., Chicago 62783	United States
+S2_00185	Metro  Hub  Logistics	638 148 Market Rd., Sydney 34542	Australia
+S2_00070	Ever Field Finance	9  142  Lake  Road,  Coimbatore  67337	India
+S2_00076	Foods Worl Future	520 72 Central Avenue, Birmingham 58985	United Kingdom
+S2_00269	Silver Hub Solution	540 131 Industrial Rd., Manchester 31374	United Kingdom
+S2_00337	Future World Food	998 134 Central Ave., Coimbatore 43482	India
+S2_00397	Healthcare World Futur	383 83 Central Ave, Singapore 68933	Singapore
+S2_00319	Royal Mart Technologies	442 94 Park Street	Singapore
+S2_00555	Prime Tech Construction	742 35 MG Road, Singapore 72810	Singapore
+S2_00308	Healthcare Works Silver	41 50 MG Road, Coimbatore 23415	India
+S2_00538	Urban Mart Logistics	482 35 Station Road, Sydney 79287	Australia
+S2_00292	Construction World Royal	654 78 Central Avenue New York 11948	United States
+S2_00102	Royal Mart Solutions	887  24  Main  Road,  Brisbane  48293	Australia
+S2_00549	Global Nest Logistics	442 125 Lake Road, London 22092	United Kingdom
+S2_00556	Royal Core Construction	817 144 Industrial Road, Birmingham 74343	United Kingdom
+S2_00064	Futur Works Logistics	400 21 Station Road Chennai 27175	India
+S2_00017	global sphere finance	205  105  Central  Avenue,  Birmingham  63713	United Kingdom
+S2_00523	Royal Peak Manufacturing	893 136 Industrial Road, Chicago 29529	United States
+S2_00577	Nova World Construction	673 30 Market Road, Chicago 86364	United States
+S2_00407	GREEN CRAFT SOLUTIONS	557 24 Central Avenue Birmingham 98663	United Kingdom
+S2_00596	Silver Point Solutions	10 108 Lake Road, London 14769	United Kingdom
+S2_00366	Metro  Bridge  Traders	43 58 Main Rd., Singapore 45706	Singapore
+S2_00594	Golden Link Construction	253 145 Park Street, Hyderabad 93554	India
+S2_00200	Golden Nest Construction	898 99 Central Avenue, New York 77468	United States
+S2_00149	SUNRISE CORE FINANCE	783 40 MG Rd., Chennai 73105	India
+S2_00055	alpha pea construction	470 92 Industrial Road, Singapore 55669	Singapore
+S2_00521	Urban Craft Traders	624 127 Station Road, Pune 46122	India
+S2_00640	Golden Wave Agriculture	430 36 Park Street, Mumbai 21991	India
+S2_00658	Vision Works Education	955 76 Park Street, Mumbai 84721	India
+S2_00027	metro star education	794 21 Main Road Chicago 94676	United States
+S2_00111	Electronic Sphere Nova	674 23 Central Ave, Bangalore 11883	India
+S2_00067	vertex peak traders	570 146 Market Road, Singapore 14854	Singapore
+S2_00459	Prime Spark Solutions	148 61 Central Avenue, Manchester 67475	United Kingdom
+S2_00024	Smart Bridge Manufacturing	156 104 MG Road, Pune 18807	India
+S2_00056	EVER WORLD MANUFACTURING	343  137  MG  Road,  London  30298	United Kingdom
+S2_00639	Prime Bridge Technologies	546 54 MG Road, Pune 20745	India
+S2_00520	Vertex Star Logistics	181 96 Park Street, New York 27226	United States
+S2_00158	Nova Vista Traders	512 16 Main Rd., Singapore 89660	Singapore
+S2_00031	ROYAL SPARK EDUCATION	982  148  Central  Avenue,  Coimbatore  35308	India
+S2_00395	Construction Spark Royal	43 74 Lake Road, Delhi 13448	India
+S2_00161	Nova Core Healthcare	503 59 Park St, Boston 28838	United States
+S2_00065	Nova Tech Logistics	84 43 MG Road Singapore 78662	Singapore
+S2_00005	Smart  Core  Traders	373 12 Main Rd., Coimbatore 86142	India
+S2_00315	URBAN STAR FINANCE	767 144 MG Rd, London 55675	United Kingdom
+S2_00502	Ever Peak Traders	96 110 Market Road, Brisbane 19642	Australia
+S2_00433	Alpha Spark Electronics	426 3 Market Road, Singapore 62197	Singapore
+S2_00003	Royal Tech Trading	814 84 Station Rd., New York 21152	United States
+S2_00511	Future Link Construction	604 135 MG Road, Pune 45830	India
+S2_00298	Sunrise Star Education	288 110 Lake Rd	Australia
+S2_00294	urban craft foods	340  52  Main  Road,  Delhi  14136	India
+S2_00513	Silver Star Foods	960 65 Park Street, Coimbatore 98112	India
+S2_00430	Smart Point Foods	393 84 Industrial Road, Sydney 31552	Australia
+S2_00058	future spark healthcare	818  149  Lake  Road,  Manchester  86211	United Kingdom
+S2_00412	Traders Vista Royal	509 51 Station Road, London 35099	United Kingdom
+S2_00232	ALPHA PEAK FOOD	100  33  Market  Road,  Chicago  21575	United States
+S2_00323	Construction Tech Sunrise	312  58  Market  Road,  Sydney  85651	Australia
+S2_00230	Education Sphere Global	140  91  Industrial  Road,  Delhi  80876	India
+S2_00461	Alpha Vista Traders	528 30 MG Road, Singapore 35448	Singapore
+S2_00101	metro sphere foods	687  49  Market  Road,  Delhi  17246	India
+S2_00387	Golden Peak Agriculture	951 77 Station Road, New York 30212	United States
+S2_00285	Urban Spark Construction	212 148 Central Avenue Singapore 61546	Singapore
+S2_00681	Blue Link Electronics	359 54 Main Road, Coimbatore 76698	India
+S2_00614	Alpha Wave Manufacturing	721 50 Lake Road, Bangalore 74314	India
+S2_00593	Nova Spark Traders	637 9 Market Road, Sydney 22212	Australia
+S2_00362	BRIGHT TECH ELECTRONICS	76  6  MG  Road,  Singapore  69424	Singapore
+S2_00044	Metro Bridg Finance	504  29  Industrial  Road,  Austin  72496	United States
+S2_00479	Nova Nest Healthcare	85 104 Park Street, New York 62213	United States
+S2_00191	Unit Link Foods	352 82 MG Rd., Singapore 28482	Singapore
+S2_00610	Royal Point Manufacturing	276 26 Lake Road, Mumbai 56366	India
+S2_00467	Prime Vista Solutions	633 12 MG Road, Melbourne 83324	Australia
+S2_00304	unity nes solutions	407  2  MG  Road,  Singapore  44087	Singapore
+S2_00563	Silver Field Solutions	267 134 Main Road, Hyderabad 62724	India
+S2_00288	Vertex  Craft  Solutions	823 125 Park St., Sydney 64941	Australia
+S2_00473	Future Vista Logistics	997 70 Lake Road, Birmingham 22574	United Kingdom
+S2_00136	Foods Sphere Nova	75 100 Industrial Road Singapore 46495	Singapore
+S2_00492	Ever Bridge Construction	893 80 Industrial Road, Austin 31879	United States
+S2_00087	Future Field Trading	609 147 MG Rd., Manchester 14019	United Kingdom
+S2_00353	METRO SPHERE FINANCE	194 5 MG Road, Hyderabad 14691	India
+S2_00347	GOLDEN WORKS FINANCE	812 50 Central Ave, Birmingham 72071	United Kingdom
+S2_00235	Bright Works Education	238 4 Park St., Boston 22495	United States
+S2_00132	Ever Core Solutions	336 34 Lake Road, Singapore 23113	Singapore
+S2_00462	Metro Core Healthcare	987 101 MG Road, London 10748	United Kingdom
+S2_00503	Smart Link Agriculture	520 95 MG Road, New York 84263	United States
+S2_00374	NOVA FIELD TECHNOLOGIES	977 131 Lake Road Melbourne 53929	Australia
+S2_00125	VISION TECH MANUFACTURING	558 77 Central Avenue Chennai 98366	India
+S2_00677	Bright Tech Traders	509 130 Industrial Road, Singapore 92123	Singapore
+S2_00373	bright craft finance	378 26 Station Rd, Coimbatore 22658	India
+S2_00342	Ever Link Logistics	864 119 Market Rd, Manchester 88576	United Kingdom
+S2_00440	Urban Edge Education	432 4 Lake Road, Manchester 24159	United Kingdom
+S2_00189	Prime World Healthcar	45 126 Industrial Road, Brisbane 25007	Australia
+S2_00444	Future Mart Healthcare	976 110 Market Road, Hyderabad 29315	India
+S2_00295	Global  Point  Electronics	19 99 Park St, Singapore 98988	Singapore
+S2_00277	Logistics Mart Blue	154 117 Central Ave., New York 27543	United States
+S2_00147	Alpha Wave Logistic	229 90 Park Street Singapore 48563	Singapore
+S2_00150	SMART BRIDGE FOODS	991  75  Main  Road	India
+S2_00394	urban nest traders	37  40  Market  Road,  Melbourne  26151	Australia
+S2_00209	Prime  Link  Logistics	154 30 Central Ave., Chicago 85029	United States
+S2_00399	Electronics Sta Metro	703 20 Main Road Singapore 82786	Singapore
+S2_00643	Unity Spark Technologies	803 63 Main Road, Manchester 17505	United Kingdom
+S2_00351	Nova Craft Electronic	953 79 Main Road Melbourne 64764	Australia
+S2_00233	Smart Spark Agriculture	771 90 Main Road Birmingham 29099	United Kingdom
+S2_00072	Green  Vista  Logistics	764 136 MG Rd, London 39126	United Kingdom
+S2_00566	Sunrise World Technologies	494 144 Station Road, Singapore 60997	Singapore
+S2_00436	Green Wave Traders	526 143 Market Road, Pune 10773	India
+S2_00047	ROYAL COR MANUFACTURING	813  14  MG  Road,  Singapore  22710	Singapore
+S2_00554	Golden Hub Healthcare	163 31 Park Street, Melbourne 18871	Australia
+S2_00590	Global Link Traders	311 68 Lake Road, Coimbatore 40012	India
+S2_00422	Smart Link Construction	768 40 Central Ave., Singapore 17798	Singapore
+S2_00071	Smart  Point  Electronics	846 115 Main Road, Austin 37908	United States
+S2_00139	SILVER NEST FINANCE	147  100  Central  Avenue,  Pune  48367	India
+S2_00009	Construction Spark Verte	141 48 MG Road, Singapore 21819	Singapore
+S2_00272	Solutions Nest Alpha	265 142 Industrial Road Austin 60321	United States
+S2_00633	Silver Edge Foods	921 49 MG Road, Birmingham 51831	United Kingdom
+S2_00372	global point agricultur	470  104  Lake  Road,  Austin  14663	United States
+S2_00684	Alpha Works Finance	948 100 MG Road, Singapore 24651	Singapore
+S2_00238	urban star logistics	374 9 Market Road Manchester 30496	United Kingdom
+S2_00169	Foods World Future	409 39 Station Rd, Boston 42071	United States
+S2_00287	Alpha Craft Trading	40 149 Lake Road, Bangalore 24118	India
+S2_00530	Golden Point Construction	280 100 Central Avenue, Boston 89534	United States
+S2_00561	Future Bridge Solutions	411 103 Lake Road, New York 15814	United States
+S2_00564	Golden Edge Construction	763 94 Main Road, Pune 36739	India
+S2_00562	Alpha Point Construction	342 31 Industrial Road, Melbourne 56493	Australia
+S2_00683	Bright Point Traders	960 96 Station Road, Melbourne 28026	Australia
+S2_00042	Golden  Hub  Construction	860 50 MG Road Birmingham 31143	United Kingdom
+S2_00376	Vertex Craf Mfg	936 18 MG Road, Melbourne 42232	Australia
+S2_00629	Alpha Point Solutions	711 23 Station Road, Bangalore 94712	India
+S2_00245	Silver  World  Agriculture	998 115 Central Ave, Singapore 37914	Singapore
+S2_00016	BRIGHT WORKS FINANCE	541 27 Station Road, Bangalore 97731	India
+S2_00475	Silver Wave Education	434 5 Market Road, New York 28241	United States
+S2_00531	Vertex Point Solutions	753 125 MG Road, Pune 19606	India
+S2_00124	Finance Vist Ever	889 16 MG Road Austin 27926	United States

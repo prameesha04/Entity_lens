@@ -1,0 +1,5 @@
+Model,Threshold Config,Inference Time (s),true_positives,false_positives,false_negatives,precision,recall,f05,macro_f05,candidate_recall
+RapidFuzz Rule-Based,similarity_threshold=85.0,0.563,635,5,173,0.9921875,0.7858910891089109,0.9426959619952495,0.8629,0.9963
+Logistic Regression,prob_threshold=0.80,0.5746,802,2,6,0.9975124378109452,0.9925742574257426,0.9965208747514911,0.9962,0.9963
+LightGBM (Raw Prob),prob_threshold=0.10,0.6132,804,2,4,0.9975186104218362,0.995049504950495,0.9970238095238096,0.9969,0.9963
+EntityLens Hybrid,"prob=0.10, margin=0.12, sim=65.0, reciprocal=True",0.7111,649,0,159,1.0,0.8032178217821783,0.9532902467685075,0.876,0.9963

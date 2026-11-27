@@ -1,0 +1,2 @@
+true_positives	false_positives	false_negatives	precision	recall	f05	candidate_recall	probability_threshold	margin_threshold	similarity_threshold
+647	1	161	0.9984567901234568	0.8007425742574258	0.9514705882352941	0.9962871287128713	0.2	0.12	65.0

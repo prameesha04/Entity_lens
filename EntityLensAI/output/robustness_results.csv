@@ -1,0 +1,7 @@
+Perturbation Scenario,Existing Hybrid Precision,Existing Hybrid Recall,Existing Hybrid F0.5,Optimized Hybrid Precision,Optimized Hybrid Recall,Optimized Hybrid F0.5
+Unperturbed Baseline,1.0,0.8032,0.9533,1.0,0.9938,0.9988
+Name Abbreviations,1.0,0.776,0.9454,1.0,0.995,0.999
+Typographical Errors,1.0,0.7673,0.9428,1.0,0.974,0.9947
+Missing Addresses,1.0,0.3874,0.7597,1.0,0.5,0.8333
+Word Order Inversion,0.9984,0.7933,0.9493,0.9987,0.9802,0.995
+Country Variation,1.0,0.8032,0.9533,1.0,0.9938,0.9988
